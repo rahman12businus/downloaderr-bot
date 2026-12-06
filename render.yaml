@@ -1,0 +1,3 @@
+# Render-specific config
+# Render detects the Dockerfile automatically and builds it.
+# No render.yaml needed for basic Docker deployments.
